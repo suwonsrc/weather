@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:02:21.972750+09:00",
+  "generated_at": "2026-11-28T23:31:21.661693+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -190,8 +190,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": null
+      "pm10": 9.2,
+      "pm25": 8.7
     },
     {
       "id": "skku",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": null,
-      "pm25": null
+      "pm10": 9.2,
+      "pm25": 8.7
     },
     {
       "id": "suwon-stream",
@@ -446,8 +446,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": null,
-      "pm25": null
+      "pm10": 9.2,
+      "pm25": 8.7
     },
     {
       "id": "gwanggyo-mountain",
@@ -643,7 +643,7 @@
     },
     {
       "id": "yeongheung-forest-park",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "영흥숲공원",
       "name_en": "Yeongheung Forest Park",
       "name_en_short": "Yeongheung Forest",
@@ -651,17 +651,17 @@
       "location_ko": "수원시 영통구 원천동",
       "location_en": "Woncheon-dong, Suwon",
       "location_en_short": "Woncheon",
-      "updated_at": "2026-11-28T23:00+09:00",
+      "updated_at": "2026-11-28T22:00:00+09:00",
       "sunrise": "07:23",
       "sunset": "17:16",
       "is_night": true,
       "lat": 37.261067,
       "lon": 127.07047,
-      "temperature": 0.7,
-      "apparent_temperature": -3.7,
-      "humidity": 74.0,
-      "wind_speed": 4.472222222222222,
-      "wind_direction": 320.0,
+      "temperature": 3.5,
+      "apparent_temperature": -0.6,
+      "humidity": 51.0,
+      "wind_speed": 5.0,
+      "wind_direction": 309.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": null,
-      "pm25": null
+      "pm10": 9.2,
+      "pm25": 8.7
     },
     {
       "id": "majung-park",
@@ -766,8 +766,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": null,
-      "pm25": null
+      "pm10": 9.2,
+      "pm25": 8.7
     }
   ]
 }
