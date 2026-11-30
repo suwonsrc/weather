@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:01:30.417315+09:00",
+  "generated_at": "2026-12-01T06:31:26.139833+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 99.0,
-      "pm25": 66.0
+      "pm10": 107.0,
+      "pm25": 64.0
     },
     {
       "id": "youth-center",
@@ -126,7 +126,7 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 83.0,
+      "pm10": 86.0,
       "pm25": 53.0
     },
     {
@@ -190,8 +190,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 111.0,
-      "pm25": 61.0
+      "pm10": 112.0,
+      "pm25": 60.0
     },
     {
       "id": "skku",
@@ -318,7 +318,7 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 83.0,
+      "pm10": 86.0,
       "pm25": 53.0
     },
     {
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 99.0,
-      "pm25": 66.0
+      "pm10": 107.0,
+      "pm25": 64.0
     },
     {
       "id": "suwon-stream",
@@ -446,8 +446,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 83.0,
-      "pm25": 53.0
+      "pm10": 56.9,
+      "pm25": 47.7
     },
     {
       "id": "gwanggyo-mountain",
@@ -510,8 +510,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 111.0,
-      "pm25": 61.0
+      "pm10": 112.0,
+      "pm25": 60.0
     },
     {
       "id": "suwon-worldcup",
@@ -575,7 +575,7 @@
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
       "pm10": 113.0,
-      "pm25": 52.0
+      "pm25": 54.0
     },
     {
       "id": "dongtan-yeoul-park",
@@ -638,8 +638,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 94.0,
-      "pm25": 69.0
+      "pm10": 96.0,
+      "pm25": 67.0
     },
     {
       "id": "yeongheung-forest-park",
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 94.0,
-      "pm25": 61.0
+      "pm10": 97.0,
+      "pm25": 64.0
     },
     {
       "id": "majung-park",
@@ -766,7 +766,7 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 83.0,
+      "pm10": 86.0,
       "pm25": 53.0
     }
   ]
