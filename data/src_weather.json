@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:01:37.528627+09:00",
+  "generated_at": "2026-12-04T09:31:29.303219+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 38.0,
-      "pm25": 30.0
+      "pm10": 48.0,
+      "pm25": 32.0
     },
     {
       "id": "youth-center",
@@ -127,11 +127,11 @@
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
       "pm10": 40.0,
-      "pm25": 30.0
+      "pm25": 33.0
     },
     {
       "id": "gwanggyo-lake-park",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "광교호수공원",
       "name_en": "Gwanggyo Lake Park",
       "name_en_short": "Gwanggyo Lake",
@@ -139,17 +139,17 @@
       "location_ko": "수원시 영통구 하동",
       "location_en": "Ha-dong, Suwon",
       "location_en_short": "Hadong",
-      "updated_at": "2026-12-04T09:00+09:00",
+      "updated_at": "2026-12-04T08:00:00+09:00",
       "sunrise": "07:29",
       "sunset": "17:14",
       "is_night": false,
       "lat": 37.283439,
       "lon": 127.065989,
-      "temperature": -0.5,
-      "apparent_temperature": -0.5,
-      "humidity": 96.0,
-      "wind_speed": 0.6944444444444444,
-      "wind_direction": 180.0,
+      "temperature": 2.8,
+      "apparent_temperature": 1.2,
+      "humidity": 100.0,
+      "wind_speed": 1.7,
+      "wind_direction": 177.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -163,9 +163,9 @@
         "text_ko": "건조",
         "text_en": "Dry"
       },
-      "run_score": 55,
-      "run_grade": "C",
-      "temp_score": 40,
+      "run_score": 68,
+      "run_grade": "B",
+      "temp_score": 80,
       "wind_score": 100,
       "wet_score": 100,
       "surface_score": 100,
@@ -177,21 +177,21 @@
       "risk_flags_ko": [],
       "risk_flags_en": [],
       "tags_ko": [
-        "쌀쌀",
+        "쾌적",
         "약한바람",
         "건조",
         "공기보통"
       ],
       "tags_en": [
-        "Chilly",
+        "Comfortable",
         "Light Breeze",
         "Dry",
         "Moderate Air"
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 43.0,
-      "pm25": 25.0
+      "pm10": 45.0,
+      "pm25": 32.0
     },
     {
       "id": "skku",
@@ -254,8 +254,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 38.0,
-      "pm25": 30.0
+      "pm10": 48.0,
+      "pm25": 32.0
     },
     {
       "id": "woncheon-stream-sindong",
@@ -319,7 +319,7 @@
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
       "pm10": 40.0,
-      "pm25": 30.0
+      "pm25": 33.0
     },
     {
       "id": "paldalsan-hwaseong",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 38.0,
-      "pm25": 30.0
+      "pm10": 48.0,
+      "pm25": 32.0
     },
     {
       "id": "suwon-stream",
@@ -447,7 +447,7 @@
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
       "pm10": 40.0,
-      "pm25": 30.0
+      "pm25": 33.0
     },
     {
       "id": "gwanggyo-mountain",
@@ -510,8 +510,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 43.0,
-      "pm25": 25.0
+      "pm10": 45.0,
+      "pm25": 32.0
     },
     {
       "id": "suwon-worldcup",
@@ -575,7 +575,7 @@
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
       "pm10": 51.0,
-      "pm25": 32.0
+      "pm25": 35.0
     },
     {
       "id": "dongtan-yeoul-park",
@@ -638,7 +638,7 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 42.0,
+      "pm10": 50.0,
       "pm25": 38.0
     },
     {
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 43.0,
-      "pm25": 37.0
+      "pm10": 46.0,
+      "pm25": 41.0
     },
     {
       "id": "majung-park",
@@ -767,7 +767,7 @@
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
       "pm10": 40.0,
-      "pm25": 30.0
+      "pm25": 33.0
     }
   ]
 }
