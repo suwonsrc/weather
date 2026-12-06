@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:01:56.936524+09:00",
+  "generated_at": "2026-12-06T15:31:30.116011+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 5.0,
-      "pm25": 5.0
+      "pm10": 3.0,
+      "pm25": 4.0
     },
     {
       "id": "youth-center",
@@ -126,8 +126,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 2.0,
-      "pm25": 2.0
+      "pm10": 3.0,
+      "pm25": 5.0
     },
     {
       "id": "gwanggyo-lake-park",
@@ -190,8 +190,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 5.2,
-      "pm25": 4.9
+      "pm10": 6.0,
+      "pm25": null
     },
     {
       "id": "skku",
@@ -254,8 +254,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 5.0,
-      "pm25": 5.0
+      "pm10": 3.0,
+      "pm25": 4.0
     },
     {
       "id": "woncheon-stream-sindong",
@@ -318,8 +318,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 2.0,
-      "pm25": 2.0
+      "pm10": 3.0,
+      "pm25": 5.0
     },
     {
       "id": "paldalsan-hwaseong",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": null
+      "pm10": 3.0,
+      "pm25": 4.0
     },
     {
       "id": "suwon-stream",
@@ -446,8 +446,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 2.0,
-      "pm25": 2.0
+      "pm10": 3.0,
+      "pm25": 5.0
     },
     {
       "id": "gwanggyo-mountain",
@@ -510,8 +510,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 9.0,
-      "pm25": 0.0
+      "pm10": 6.0,
+      "pm25": null
     },
     {
       "id": "suwon-worldcup",
@@ -574,7 +574,7 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 5.0,
+      "pm10": 7.0,
       "pm25": 0.0
     },
     {
@@ -587,17 +587,17 @@
       "location_ko": "화성시 동탄 오산동",
       "location_en": "Osan-dong, Dongtan",
       "location_en_short": "Osan",
-      "updated_at": "2026-12-06T15:00+09:00",
+      "updated_at": "2026-12-06T15:30+09:00",
       "sunrise": "07:31",
       "sunset": "17:14",
       "is_night": false,
       "lat": 37.198689,
       "lon": 127.086609,
-      "temperature": 11.6,
-      "apparent_temperature": 11.6,
+      "temperature": 12.0,
+      "apparent_temperature": 12.0,
       "humidity": 85.0,
-      "wind_speed": 3.944444444444444,
-      "wind_direction": 81.0,
+      "wind_speed": 3.8333333333333335,
+      "wind_direction": 83.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -638,7 +638,7 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
+      "pm10": 7.0,
       "pm25": 5.0
     },
     {
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 2.0
+      "pm10": 3.0,
+      "pm25": 1.0
     },
     {
       "id": "majung-park",
@@ -766,8 +766,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 2.0,
-      "pm25": 2.0
+      "pm10": 3.0,
+      "pm25": 5.0
     }
   ]
 }
