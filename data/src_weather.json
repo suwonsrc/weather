@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:17:29.825467+09:00",
+  "generated_at": "2026-12-07T04:31:22.763012+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -766,8 +766,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.6,
-      "pm25": 1.3
+      "pm10": 2.0,
+      "pm25": 3.0
     }
   ]
 }
