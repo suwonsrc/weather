@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:01:36.095796+09:00",
+  "generated_at": "2026-12-07T03:31:33.779884+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.0,
-      "pm25": 5.0
+      "pm10": 3.0,
+      "pm25": 2.0
     },
     {
       "id": "youth-center",
@@ -126,8 +126,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 5.0
+      "pm10": 2.0,
+      "pm25": 2.0
     },
     {
       "id": "gwanggyo-lake-park",
@@ -190,8 +190,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 5.0
+      "pm10": 2.0,
+      "pm25": 2.0
     },
     {
       "id": "skku",
@@ -254,8 +254,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.0,
-      "pm25": 5.0
+      "pm10": 3.0,
+      "pm25": 2.0
     },
     {
       "id": "woncheon-stream-sindong",
@@ -318,8 +318,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 5.0
+      "pm10": 2.0,
+      "pm25": 2.0
     },
     {
       "id": "paldalsan-hwaseong",
@@ -382,12 +382,12 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.0,
-      "pm25": 5.0
+      "pm10": 3.0,
+      "pm25": 2.0
     },
     {
       "id": "suwon-stream",
-      "provider": "kma",
+      "provider": "open-meteo",
       "name_ko": "수원천",
       "name_en": "Suwoncheon Stream",
       "name_en_short": "Suwon Stream",
@@ -395,24 +395,24 @@
       "location_ko": "수원시 팔달구 지동",
       "location_en": "Ji-dong, Suwon",
       "location_en_short": "Jidong",
-      "updated_at": "2026-12-07T02:00:00+09:00",
+      "updated_at": "2026-12-07T03:30+09:00",
       "sunrise": "07:32",
       "sunset": "17:14",
       "is_night": true,
       "lat": 37.266571,
       "lon": 127.015022,
-      "temperature": 11.7,
-      "apparent_temperature": 11.7,
-      "humidity": 82.0,
-      "wind_speed": 5.0,
-      "wind_direction": 98.0,
-      "rain_now": 0.1,
+      "temperature": 10.3,
+      "apparent_temperature": 10.3,
+      "humidity": 93.0,
+      "wind_speed": 4.166666666666667,
+      "wind_direction": 80.0,
+      "rain_now": 0.13,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
       "freeze_surface_risk": false,
-      "forecast_rain_3h": 2.0,
+      "forecast_rain_3h": 1.0,
       "forecast_snow_3h": 0.0,
-      "recent_rain_3h": 2.0,
+      "recent_rain_3h": 1.0,
       "recent_snow_3h": 0.0,
       "wet_badge": {
         "level": "wet",
@@ -446,8 +446,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 5.0
+      "pm10": 2.0,
+      "pm25": 2.0
     },
     {
       "id": "gwanggyo-mountain",
@@ -510,8 +510,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.0,
-      "pm25": 5.0
+      "pm10": 3.0,
+      "pm25": 2.0
     },
     {
       "id": "suwon-worldcup",
@@ -574,7 +574,7 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 8.0,
+      "pm10": 5.0,
       "pm25": 0.0
     },
     {
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 6.0,
-      "pm25": 6.0
+      "pm10": 3.0,
+      "pm25": 5.0
     },
     {
       "id": "majung-park",
@@ -766,8 +766,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.7,
-      "pm25": 1.5
+      "pm10": 2.0,
+      "pm25": 2.0
     }
   ]
 }
