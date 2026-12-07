@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:01:30.688820+09:00",
+  "generated_at": "2026-12-07T16:31:13.950405+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 5.0,
-      "pm25": 0.0
+      "pm10": 6.0,
+      "pm25": 1.0
     },
     {
       "id": "youth-center",
@@ -254,8 +254,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 5.0,
-      "pm25": 0.0
+      "pm10": 6.0,
+      "pm25": 1.0
     },
     {
       "id": "woncheon-stream-sindong",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 5.0,
-      "pm25": 0.0
+      "pm10": 6.0,
+      "pm25": 1.0
     },
     {
       "id": "suwon-stream",
@@ -510,12 +510,12 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 5.0,
-      "pm25": 0.0
+      "pm10": 6.0,
+      "pm25": 1.0
     },
     {
       "id": "suwon-worldcup",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "수원월드컵경기장",
       "name_en": "Suwon World Cup Stadium",
       "name_en_short": "Suwon World Cup",
@@ -523,58 +523,58 @@
       "location_ko": "수원시 팔달구 우만동",
       "location_en": "Uman-dong, Suwon",
       "location_en_short": "Uman",
-      "updated_at": "2026-12-07T16:00+09:00",
+      "updated_at": "2026-12-07T15:00:00+09:00",
       "sunrise": "07:32",
       "sunset": "17:14",
       "is_night": false,
       "lat": 37.286545,
       "lon": 127.036871,
-      "temperature": 11.2,
-      "apparent_temperature": 11.2,
-      "humidity": 95.0,
-      "wind_speed": 4.138888888888889,
-      "wind_direction": 20.0,
-      "rain_now": 0.95,
+      "temperature": 11.1,
+      "apparent_temperature": 11.1,
+      "humidity": 100.0,
+      "wind_speed": 0.7,
+      "wind_direction": 45.0,
+      "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
       "freeze_surface_risk": false,
-      "forecast_rain_3h": 0.4,
+      "forecast_rain_3h": 13.0,
       "forecast_snow_3h": 0.0,
-      "recent_rain_3h": 0.4,
+      "recent_rain_3h": 13.0,
       "recent_snow_3h": 0.0,
       "wet_badge": {
-        "level": "wet",
-        "text_ko": "살짝젖음",
-        "text_en": "Damp"
+        "level": "bad",
+        "text_ko": "노면젖음",
+        "text_en": "Wet"
       },
-      "run_score": 82,
-      "run_grade": "A",
+      "run_score": 40,
+      "run_grade": "D",
       "temp_score": 100,
-      "wind_score": 70,
-      "wet_score": 65,
-      "surface_score": 65,
+      "wind_score": 100,
+      "wet_score": 35,
+      "surface_score": 35,
       "air_score": 100,
       "outfit_ko": "👕 긴팔 T셔츠 + 러닝 타이츠/팬츠 (쌀쌀한 날씨: 손 체온 보호용 얇은 러닝 장갑 지참 권장 🧤)",
       "outfit_en": "👕 Long sleeves & tights (Cool weather: Light running gloves recommended 🧤)",
-      "pace_tip_ko": "🏃‍♂️ [쾌적 기온] 체온 유지가 용이한 좋은 러닝 환경입니다. 충분한 워밍업 후 주행 목표 페이스 유지를 시도해보세요.",
-      "pace_tip_en": "🏃‍♂️ [Optimal Temp] Great running environment. Maintain your target pace after a proper warmup.",
+      "pace_tip_ko": "🏃‍♂️ [쾌적 기온] 체온 유지가 용이한 좋은 러닝 환경입니다. 충분한 워밍업 후 주행 목표 페이스 유지를 시도해보세요. ☔ 노면이 젖어있으므로 코너링 시 속도를 줄이고 내리막/만곡 보도블럭 구간에서 발목 착지에 유의하세요.",
+      "pace_tip_en": "🏃‍♂️ [Optimal Temp] Great running environment. Maintain your target pace after a proper warmup. ☔ Wet surface. Slow down on turns and exercise ankle care on slippery downhills.",
       "risk_flags_ko": [],
       "risk_flags_en": [],
       "tags_ko": [
         "최적",
-        "다소바람",
-        "살짝젖음",
+        "약한바람",
+        "노면젖음",
         "공기좋음"
       ],
       "tags_en": [
         "Optimal",
-        "Moderate Wind",
-        "Damp",
+        "Light Breeze",
+        "Wet",
         "Good Air"
       ],
-      "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
-      "advice_short_en": "Great running condition 😄",
-      "pm10": 12.0,
+      "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
+      "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
+      "pm10": 13.0,
       "pm25": 1.0
     },
     {
@@ -638,8 +638,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 7.0,
-      "pm25": 4.0
+      "pm10": 4.0,
+      "pm25": 3.0
     },
     {
       "id": "yeongheung-forest-park",
@@ -703,7 +703,7 @@
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
       "pm10": 3.0,
-      "pm25": 3.0
+      "pm25": 1.0
     },
     {
       "id": "majung-park",
