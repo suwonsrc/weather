@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:02:23.837013+09:00",
+  "generated_at": "2026-12-09T22:31:53.019215+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": null,
-      "pm25": null
+      "pm10": 5.5,
+      "pm25": 5.3
     },
     {
       "id": "majung-park",
