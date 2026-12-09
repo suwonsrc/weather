@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:01:56.591476+09:00",
+  "generated_at": "2026-12-09T16:32:17.274819+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 1.0
+      "pm10": 3.0,
+      "pm25": 2.0
     },
     {
       "id": "youth-center",
@@ -126,8 +126,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": 3.0
+      "pm10": 5.5,
+      "pm25": 5.4
     },
     {
       "id": "gwanggyo-lake-park",
@@ -154,21 +154,21 @@
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
       "freeze_surface_risk": false,
-      "forecast_rain_3h": 0.0,
+      "forecast_rain_3h": 1.0,
       "forecast_snow_3h": 0.0,
-      "recent_rain_3h": 0.0,
+      "recent_rain_3h": 1.0,
       "recent_snow_3h": 0.0,
       "wet_badge": {
-        "level": "good",
-        "text_ko": "건조",
-        "text_en": "Dry"
+        "level": "wet",
+        "text_ko": "살짝젖음",
+        "text_en": "Damp"
       },
-      "run_score": 100,
+      "run_score": 90,
       "run_grade": "A",
       "temp_score": 100,
       "wind_score": 100,
-      "wet_score": 100,
-      "surface_score": 100,
+      "wet_score": 65,
+      "surface_score": 65,
       "air_score": 100,
       "outfit_ko": "👕 기모 긴팔 + 방풍 자켓 + 롱타이츠 + 러닝 장갑 필수 🧤 (손 체온 보호 및 보온)",
       "outfit_en": "👕 Thermal long sleeves, windproof jacket, tights & running gloves required 🧤",
@@ -179,18 +179,18 @@
       "tags_ko": [
         "최적",
         "약한바람",
-        "건조",
+        "살짝젖음",
         "공기좋음"
       ],
       "tags_en": [
         "Optimal",
         "Light Breeze",
-        "Dry",
+        "Damp",
         "Good Air"
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 2.0,
+      "pm10": 1.0,
       "pm25": null
     },
     {
@@ -254,8 +254,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 1.0
+      "pm10": null,
+      "pm25": null
     },
     {
       "id": "woncheon-stream-sindong",
@@ -282,21 +282,21 @@
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
       "freeze_surface_risk": false,
-      "forecast_rain_3h": 0.0,
+      "forecast_rain_3h": 1.0,
       "forecast_snow_3h": 0.0,
-      "recent_rain_3h": 0.0,
+      "recent_rain_3h": 1.0,
       "recent_snow_3h": 0.0,
       "wet_badge": {
-        "level": "good",
-        "text_ko": "건조",
-        "text_en": "Dry"
+        "level": "wet",
+        "text_ko": "살짝젖음",
+        "text_en": "Damp"
       },
-      "run_score": 91,
+      "run_score": 80,
       "run_grade": "A",
       "temp_score": 80,
       "wind_score": 100,
-      "wet_score": 100,
-      "surface_score": 100,
+      "wet_score": 65,
+      "surface_score": 65,
       "air_score": 100,
       "outfit_ko": "👕 기모 긴팔 + 방풍 자켓 + 롱타이츠 + 러닝 장갑 필수 🧤 (손 체온 보호 및 보온)",
       "outfit_en": "👕 Thermal long sleeves, windproof jacket, tights & running gloves required 🧤",
@@ -307,19 +307,19 @@
       "tags_ko": [
         "쾌적",
         "약한바람",
-        "건조",
+        "살짝젖음",
         "공기좋음"
       ],
       "tags_en": [
         "Comfortable",
         "Light Breeze",
-        "Dry",
+        "Damp",
         "Good Air"
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": 3.0
+      "pm10": 5.5,
+      "pm25": 5.4
     },
     {
       "id": "paldalsan-hwaseong",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
-      "pm25": 1.0
+      "pm10": 3.0,
+      "pm25": 2.0
     },
     {
       "id": "suwon-stream",
@@ -447,7 +447,7 @@
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
       "pm10": null,
-      "pm25": 3.0
+      "pm25": 1.0
     },
     {
       "id": "gwanggyo-mountain",
@@ -510,7 +510,7 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 2.0,
+      "pm10": 1.0,
       "pm25": null
     },
     {
@@ -574,7 +574,7 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 4.0,
+      "pm10": 9.0,
       "pm25": 0.0
     },
     {
@@ -638,12 +638,12 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 1.0,
-      "pm25": 1.0
+      "pm10": null,
+      "pm25": null
     },
     {
       "id": "yeongheung-forest-park",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "영흥숲공원",
       "name_en": "Yeongheung Forest Park",
       "name_en_short": "Yeongheung Forest",
@@ -651,36 +651,36 @@
       "location_ko": "수원시 영통구 원천동",
       "location_en": "Woncheon-dong, Suwon",
       "location_en_short": "Woncheon",
-      "updated_at": "2026-12-09T16:00+09:00",
+      "updated_at": "2026-12-09T15:00:00+09:00",
       "sunrise": "07:33",
       "sunset": "17:14",
       "is_night": false,
       "lat": 37.261067,
       "lon": 127.07047,
-      "temperature": 5.1,
-      "apparent_temperature": 2.3,
-      "humidity": 86.0,
-      "wind_speed": 3.5,
-      "wind_direction": 66.0,
+      "temperature": 6.9,
+      "apparent_temperature": 4.8,
+      "humidity": 75.0,
+      "wind_speed": 2.9,
+      "wind_direction": 86.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
       "freeze_surface_risk": false,
-      "forecast_rain_3h": 0.0,
+      "forecast_rain_3h": 1.0,
       "forecast_snow_3h": 0.0,
-      "recent_rain_3h": 0.0,
+      "recent_rain_3h": 1.0,
       "recent_snow_3h": 0.0,
       "wet_badge": {
-        "level": "good",
-        "text_ko": "건조",
-        "text_en": "Dry"
+        "level": "wet",
+        "text_ko": "살짝젖음",
+        "text_en": "Damp"
       },
-      "run_score": 84,
+      "run_score": 80,
       "run_grade": "A",
       "temp_score": 80,
-      "wind_score": 70,
-      "wet_score": 100,
-      "surface_score": 100,
+      "wind_score": 100,
+      "wet_score": 65,
+      "surface_score": 65,
       "air_score": 100,
       "outfit_ko": "👕 기모 긴팔 + 방풍 자켓 + 롱타이츠 + 러닝 장갑 필수 🧤 (손 체온 보호 및 보온)",
       "outfit_en": "👕 Thermal long sleeves, windproof jacket, tights & running gloves required 🧤",
@@ -690,20 +690,20 @@
       "risk_flags_en": [],
       "tags_ko": [
         "쾌적",
-        "다소바람",
-        "건조",
+        "약한바람",
+        "살짝젖음",
         "공기좋음"
       ],
       "tags_en": [
         "Comfortable",
-        "Moderate Wind",
-        "Dry",
+        "Light Breeze",
+        "Damp",
         "Good Air"
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
       "pm10": 3.0,
-      "pm25": 2.0
+      "pm25": 3.0
     },
     {
       "id": "majung-park",
@@ -767,7 +767,7 @@
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
       "pm10": null,
-      "pm25": 3.0
+      "pm25": 1.0
     }
   ]
 }
