@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:01:57.068001+09:00",
+  "generated_at": "2026-12-12T15:31:43.705407+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 47.0,
-      "pm25": 33.0
+      "pm10": 43.0,
+      "pm25": 21.0
     },
     {
       "id": "youth-center",
@@ -126,8 +126,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 27.0,
-      "pm25": 16.0
+      "pm10": 55.0,
+      "pm25": 18.0
     },
     {
       "id": "gwanggyo-lake-park",
@@ -190,12 +190,12 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 39.0,
-      "pm25": 21.0
+      "pm10": 40.0,
+      "pm25": 22.0
     },
     {
       "id": "skku",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "성균관대학교",
       "name_en": "Sungkyunkwan Univ. (Suwon)",
       "name_en_short": "SKKU (Suwon)",
@@ -203,17 +203,17 @@
       "location_ko": "수원시 장안구 율전동",
       "location_en": "Yuljeon-dong, Suwon",
       "location_en_short": "Yuljeon",
-      "updated_at": "2026-12-12T15:00+09:00",
+      "updated_at": "2026-12-12T14:00:00+09:00",
       "sunrise": "07:36",
       "sunset": "17:15",
       "is_night": false,
       "lat": 37.293788,
       "lon": 126.974365,
-      "temperature": 5.1,
+      "temperature": 5.5,
       "apparent_temperature": 3.8,
-      "humidity": 49.0,
-      "wind_speed": 1.7222222222222223,
-      "wind_direction": 339.0,
+      "humidity": 56.0,
+      "wind_speed": 2.1,
+      "wind_direction": 30.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -254,8 +254,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 47.0,
-      "pm25": 33.0
+      "pm10": 43.0,
+      "pm25": 21.0
     },
     {
       "id": "woncheon-stream-sindong",
@@ -318,8 +318,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 27.0,
-      "pm25": 16.0
+      "pm10": 55.0,
+      "pm25": 18.0
     },
     {
       "id": "paldalsan-hwaseong",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 47.0,
-      "pm25": 33.0
+      "pm10": 43.0,
+      "pm25": 21.0
     },
     {
       "id": "suwon-stream",
@@ -446,8 +446,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 27.0,
-      "pm25": 16.0
+      "pm10": 55.0,
+      "pm25": 18.0
     },
     {
       "id": "gwanggyo-mountain",
@@ -510,8 +510,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 39.0,
-      "pm25": 21.0
+      "pm10": 28.6,
+      "pm25": 28.0
     },
     {
       "id": "suwon-worldcup",
@@ -574,8 +574,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 42.0,
-      "pm25": 27.0
+      "pm10": 37.0,
+      "pm25": 21.0
     },
     {
       "id": "dongtan-yeoul-park",
@@ -638,8 +638,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 28.6,
-      "pm25": 28.0
+      "pm10": 34.0,
+      "pm25": 30.0
     },
     {
       "id": "yeongheung-forest-park",
@@ -702,8 +702,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 26.0,
-      "pm25": 26.0
+      "pm10": 28.6,
+      "pm25": 28.0
     },
     {
       "id": "majung-park",
@@ -766,8 +766,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 27.0,
-      "pm25": 16.0
+      "pm10": 55.0,
+      "pm25": 18.0
     }
   ]
 }
