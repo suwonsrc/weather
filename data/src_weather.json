@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:43:36.528229+09:00",
+  "generated_at": "2026-12-15T22:01:55.829965+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -131,7 +131,7 @@
     },
     {
       "id": "gwanggyo-lake-park",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "광교호수공원",
       "name_en": "Gwanggyo Lake Park",
       "name_en_short": "Gwanggyo Lake",
@@ -139,17 +139,17 @@
       "location_ko": "수원시 영통구 하동",
       "location_en": "Ha-dong, Suwon",
       "location_en_short": "Hadong",
-      "updated_at": "2026-12-15T21:30+09:00",
+      "updated_at": "2026-12-15T21:00:00+09:00",
       "sunrise": "07:38",
       "sunset": "17:15",
       "is_night": true,
       "lat": 37.283439,
       "lon": 127.065989,
-      "temperature": 5.1,
-      "apparent_temperature": 2.7,
-      "humidity": 77.0,
-      "wind_speed": 2.9166666666666665,
-      "wind_direction": 96.0,
+      "temperature": 7.8,
+      "apparent_temperature": 7.8,
+      "humidity": 61.0,
+      "wind_speed": 0.7,
+      "wind_direction": 146.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -163,9 +163,9 @@
         "text_ko": "건조",
         "text_en": "Dry"
       },
-      "run_score": 91,
+      "run_score": 100,
       "run_grade": "A",
-      "temp_score": 80,
+      "temp_score": 100,
       "wind_score": 100,
       "wet_score": 100,
       "surface_score": 100,
@@ -177,21 +177,21 @@
       "risk_flags_ko": [],
       "risk_flags_en": [],
       "tags_ko": [
-        "쾌적",
+        "최적",
         "약한바람",
         "건조",
         "공기좋음"
       ],
       "tags_en": [
-        "Comfortable",
+        "Optimal",
         "Light Breeze",
         "Dry",
         "Good Air"
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 9.7,
-      "pm25": 8.4
+      "pm10": 6.0,
+      "pm25": null
     },
     {
       "id": "skku",
@@ -382,8 +382,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": null
+      "pm10": 12.0,
+      "pm25": 5.0
     },
     {
       "id": "suwon-stream",
@@ -510,8 +510,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 9.7,
-      "pm25": 8.4
+      "pm10": 10.8,
+      "pm25": 9.1
     },
     {
       "id": "suwon-worldcup",
@@ -574,8 +574,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": null
+      "pm10": 11.0,
+      "pm25": 5.0
     },
     {
       "id": "dongtan-yeoul-park",
@@ -638,12 +638,12 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": 9.7,
-      "pm25": 8.4
+      "pm10": 7.0,
+      "pm25": 9.0
     },
     {
       "id": "yeongheung-forest-park",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "영흥숲공원",
       "name_en": "Yeongheung Forest Park",
       "name_en_short": "Yeongheung Forest",
@@ -651,17 +651,17 @@
       "location_ko": "수원시 영통구 원천동",
       "location_en": "Woncheon-dong, Suwon",
       "location_en_short": "Woncheon",
-      "updated_at": "2026-12-15T21:30+09:00",
+      "updated_at": "2026-12-15T21:00:00+09:00",
       "sunrise": "07:38",
       "sunset": "17:15",
       "is_night": true,
       "lat": 37.261067,
       "lon": 127.07047,
-      "temperature": 5.1,
-      "apparent_temperature": 2.5,
-      "humidity": 78.0,
-      "wind_speed": 3.138888888888889,
-      "wind_direction": 107.0,
+      "temperature": 6.9,
+      "apparent_temperature": 5.4,
+      "humidity": 62.0,
+      "wind_speed": 2.2,
+      "wind_direction": 129.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -675,10 +675,10 @@
         "text_ko": "건조",
         "text_en": "Dry"
       },
-      "run_score": 84,
+      "run_score": 100,
       "run_grade": "A",
-      "temp_score": 80,
-      "wind_score": 70,
+      "temp_score": 100,
+      "wind_score": 100,
       "wet_score": 100,
       "surface_score": 100,
       "air_score": 100,
@@ -689,14 +689,14 @@
       "risk_flags_ko": [],
       "risk_flags_en": [],
       "tags_ko": [
-        "쾌적",
-        "다소바람",
+        "최적",
+        "약한바람",
         "건조",
         "공기좋음"
       ],
       "tags_en": [
-        "Comfortable",
-        "Moderate Wind",
+        "Optimal",
+        "Light Breeze",
         "Dry",
         "Good Air"
       ],
@@ -766,8 +766,8 @@
       ],
       "advice_short_ko": "러닝하기 아주 좋은 컨디션입니다 😄",
       "advice_short_en": "Great running condition 😄",
-      "pm10": null,
-      "pm25": null
+      "pm10": 6.0,
+      "pm25": 13.0
     }
   ]
 }
