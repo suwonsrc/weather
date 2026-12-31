@@ -41,7 +41,7 @@
       "wind_score": 100,
       "wet_score": 10,
       "surface_score": 10,
-      "air_score": 100,
+      "air_score": 40,
       "outfit_ko": "👕 방한 자켓 + 방풍 타이츠 + 두꺼운 방한 러닝 장갑 필수 🧤 (손 시림 방지) + 넥워머·귀마개 모자",
       "outfit_en": "👕 Thermal jacket, windproof tights, heavy running gloves 🧤 & neck warmer",
       "pace_tip_ko": "🚨 [야외 러닝 금지] 영하의 날씨가 지속되어 잔설이 블랙아이스/빙판으로 변했습니다. 낙상 및 인대 손상 위험이 매우 높으니 야외 러닝을 금지하고 실내 트레드밀/휴식을 강력히 권장합니다.",
@@ -52,22 +52,22 @@
         "쌀쌀",
         "약한바람",
         "결빙",
-        "공기좋음"
+        "공기나쁨"
       ],
       "tags_en": [
         "Chilly",
         "Light Breeze",
         "Icy",
-        "Good Air"
+        "Bad Air"
       ],
       "advice_short_ko": "🚨 빙판길 결빙 위험 - 야외 러닝 금지 및 실내 운동 권장!",
       "advice_short_en": "🚨 Ice hazard! Outdoor running prohibited.",
-      "pm10": 17.2,
-      "pm25": 12.8
+      "pm10": 47.0,
+      "pm25": 49.0
     },
     {
       "id": "youth-center",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "청소년문화센터",
       "name_en": "Youth Culture Center",
       "name_en_short": "Youth Center",
@@ -617,7 +617,7 @@
       "wind_score": 100,
       "wet_score": 100,
       "surface_score": 100,
-      "air_score": 75,
+      "air_score": 40,
       "outfit_ko": "👕 방한 자켓 + 방풍 타이츠 + 두꺼운 방한 러닝 장갑 필수 🧤 (손 시림 방지) + 넥워머·귀마개 모자",
       "outfit_en": "👕 Thermal jacket, windproof tights, heavy running gloves 🧤 & neck warmer",
       "pace_tip_ko": "🏃‍♂️ [쾌적 기온] 체온 유지가 용이한 좋은 러닝 환경입니다. 충분한 워밍업 후 주행 목표 페이스 유지를 시도해보세요. 🌙 [야간 러닝 시야] 어두운 밤 러닝 시 야간 시야 확보와 차량 유의를 위해 발광 밴드/반사 조끼를 착용하세요.",
@@ -628,13 +628,13 @@
         "쌀쌀",
         "약한바람",
         "건조",
-        "공기보통"
+        "공기나쁨"
       ],
       "tags_en": [
         "Chilly",
         "Light Breeze",
         "Dry",
-        "Moderate Air"
+        "Bad Air"
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
