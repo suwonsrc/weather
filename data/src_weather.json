@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T23:02:26.629477+09:00",
+  "generated_at": "2027-01-02T23:32:22.448852+09:00",
   "courses": [
     {
       "id": "seoho-park",
@@ -62,8 +62,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 8.0,
-      "pm25": 4.0
+      "pm10": 14.0,
+      "pm25": 5.0
     },
     {
       "id": "youth-center",
@@ -127,7 +127,7 @@
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
       "pm10": 10.0,
-      "pm25": 7.0
+      "pm25": 5.0
     },
     {
       "id": "gwanggyo-lake-park",
@@ -190,12 +190,12 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 10.0,
-      "pm25": 7.0
+      "pm10": 11.6,
+      "pm25": 10.7
     },
     {
       "id": "skku",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "성균관대학교",
       "name_en": "Sungkyunkwan Univ. (Suwon)",
       "name_en_short": "SKKU (Suwon)",
@@ -203,17 +203,17 @@
       "location_ko": "수원시 장안구 율전동",
       "location_en": "Yuljeon-dong, Suwon",
       "location_en_short": "Yuljeon",
-      "updated_at": "2027-01-02T23:00+09:00",
+      "updated_at": "2027-01-02T22:00:00+09:00",
       "sunrise": "07:46",
       "sunset": "17:24",
       "is_night": true,
       "lat": 37.293788,
       "lon": 126.974365,
-      "temperature": -9.5,
-      "apparent_temperature": -14.3,
-      "humidity": 65.0,
-      "wind_speed": 2.5,
-      "wind_direction": 331.0,
+      "temperature": -8.1,
+      "apparent_temperature": -12.4,
+      "humidity": 51.0,
+      "wind_speed": 2.3,
+      "wind_direction": 22.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -254,12 +254,12 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 8.0,
-      "pm25": 4.0
+      "pm10": null,
+      "pm25": null
     },
     {
       "id": "woncheon-stream-sindong",
-      "provider": "kma",
+      "provider": "open-meteo",
       "name_ko": "원천리천(신동)",
       "name_en": "Woncheon Stream (Sindong)",
       "name_en_short": "Woncheon Stream",
@@ -267,12 +267,76 @@
       "location_ko": "수원시 영통구 신동",
       "location_en": "Sin-dong, Suwon",
       "location_en_short": "Sindong",
-      "updated_at": "2027-01-02T22:00:00+09:00",
+      "updated_at": "2027-01-02T23:30+09:00",
       "sunrise": "07:45",
       "sunset": "17:24",
       "is_night": true,
       "lat": 37.248469,
       "lon": 127.041965,
+      "temperature": -10.7,
+      "apparent_temperature": -15.3,
+      "humidity": 73.0,
+      "wind_speed": 2.1944444444444446,
+      "wind_direction": 344.0,
+      "rain_now": 0.0,
+      "snow_now": 0.0,
+      "snow_memory_mm": 0.0,
+      "freeze_surface_risk": false,
+      "forecast_rain_3h": 0.0,
+      "forecast_snow_3h": 0.0,
+      "recent_rain_3h": 0.0,
+      "recent_snow_3h": 0.0,
+      "wet_badge": {
+        "level": "good",
+        "text_ko": "건조",
+        "text_en": "Dry"
+      },
+      "run_score": 20,
+      "run_grade": "E",
+      "temp_score": 20,
+      "wind_score": 100,
+      "wet_score": 100,
+      "surface_score": 100,
+      "air_score": 100,
+      "outfit_ko": "👕 방한 자켓 + 방풍 타이츠 + 두꺼운 방한 러닝 장갑 필수 🧤 (손 시림 방지) + 넥워머·귀마개 모자",
+      "outfit_en": "👕 Thermal jacket, windproof tights, heavy running gloves 🧤 & neck warmer",
+      "pace_tip_ko": "❄️ [한파 주의] 강한 한기로 심박수가 급상승합니다. 웜업을 15분 이상 충분히 하고 호흡 시 넥워머로 차가운 공기를 가려주세요. 🌙 [야간 러닝 시야] 어두운 밤 러닝 시 야간 시야 확보와 차량 유의를 위해 발광 밴드/반사 조끼를 착용하세요.",
+      "pace_tip_en": "❄️ [Severe Cold] Warm up thoroughly for 15+ minutes and use a neck warmer to shield lungs from freezing air. 🌙 [Night Running Safety] Wear reflective gear or LED band for visibility and traffic safety.",
+      "risk_flags_ko": [],
+      "risk_flags_en": [],
+      "tags_ko": [
+        "혹한",
+        "약한바람",
+        "건조",
+        "공기좋음"
+      ],
+      "tags_en": [
+        "Severe Cold",
+        "Light Breeze",
+        "Dry",
+        "Good Air"
+      ],
+      "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
+      "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
+      "pm10": 11.6,
+      "pm25": 10.7
+    },
+    {
+      "id": "paldalsan-hwaseong",
+      "provider": "kma",
+      "name_ko": "팔달산(수원화성, 행궁동)",
+      "name_en": "Paldalsan Fortress Area",
+      "name_en_short": "Paldalsan Area",
+      "name": "팔달산(수원화성, 행궁동)",
+      "location_ko": "수원시 팔달구 행궁동",
+      "location_en": "Haenggung-dong, Suwon",
+      "location_en_short": "Haenggung",
+      "updated_at": "2027-01-02T22:00:00+09:00",
+      "sunrise": "07:45",
+      "sunset": "17:24",
+      "is_night": true,
+      "lat": 37.277614,
+      "lon": 127.01065,
       "temperature": -7.2,
       "apparent_temperature": -12.7,
       "humidity": 47.0,
@@ -318,8 +382,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 11.6,
-      "pm25": 10.7
+      "pm10": 14.0,
+      "pm25": 5.0
     },
     {
       "id": "suwon-stream",
@@ -383,7 +447,7 @@
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
       "pm10": 10.0,
-      "pm25": 7.0
+      "pm25": 5.0
     },
     {
       "id": "gwanggyo-mountain",
@@ -446,8 +510,8 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 8.0,
-      "pm25": 4.0
+      "pm10": null,
+      "pm25": null
     },
     {
       "id": "suwon-worldcup",
@@ -510,12 +574,12 @@
       ],
       "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
       "advice_short_en": "Decent running condition 🙂",
-      "pm10": 12.0,
+      "pm10": 21.0,
       "pm25": 4.0
     },
     {
       "id": "dongtan-yeoul-park",
-      "provider": "open-meteo",
+      "provider": "kma",
       "name_ko": "동탄여울공원",
       "name_en": "Dongtan Yeoul Park",
       "name_en_short": "Dongtan Yeoul",
@@ -523,17 +587,17 @@
       "location_ko": "화성시 동탄 오산동",
       "location_en": "Osan-dong, Dongtan",
       "location_en_short": "Osan",
-      "updated_at": "2027-01-02T23:00+09:00",
+      "updated_at": "2027-01-02T22:00:00+09:00",
       "sunrise": "07:45",
       "sunset": "17:24",
       "is_night": true,
       "lat": 37.198689,
       "lon": 127.086609,
-      "temperature": -9.5,
-      "apparent_temperature": -13.9,
-      "humidity": 71.0,
-      "wind_speed": 2.1944444444444446,
-      "wind_direction": 344.0,
+      "temperature": -7.4,
+      "apparent_temperature": -11.4,
+      "humidity": 49.0,
+      "wind_speed": 2.2,
+      "wind_direction": 280.0,
       "rain_now": 0.0,
       "snow_now": 0.0,
       "snow_memory_mm": 0.0,
@@ -547,9 +611,9 @@
         "text_ko": "건조",
         "text_en": "Dry"
       },
-      "run_score": 20,
-      "run_grade": "E",
-      "temp_score": 20,
+      "run_score": 73,
+      "run_grade": "B",
+      "temp_score": 40,
       "wind_score": 100,
       "wet_score": 100,
       "surface_score": 100,
@@ -561,21 +625,21 @@
       "risk_flags_ko": [],
       "risk_flags_en": [],
       "tags_ko": [
-        "혹한",
+        "쌀쌀",
         "약한바람",
         "건조",
         "공기좋음"
       ],
       "tags_en": [
-        "Severe Cold",
+        "Chilly",
         "Light Breeze",
         "Dry",
         "Good Air"
       ],
-      "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
-      "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": null,
-      "pm25": null
+      "advice_short_ko": "주의하면서 뛰기 좋은 컨디션입니다 🙂",
+      "advice_short_en": "Decent running condition 🙂",
+      "pm10": 11.6,
+      "pm25": 10.7
     },
     {
       "id": "yeongheung-forest-park",
@@ -638,8 +702,8 @@
       ],
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
-      "pm10": 9.0,
-      "pm25": 4.0
+      "pm10": 11.0,
+      "pm25": 7.0
     },
     {
       "id": "majung-park",
@@ -703,7 +767,7 @@
       "advice_short_ko": "🚨 기상/공기질 불량 - 야외 러닝을 자제하고 실내 운동을 권장합니다.",
       "advice_short_en": "🚨 Poor conditions! Reduce intensity or train indoors.",
       "pm10": 10.0,
-      "pm25": 7.0
+      "pm25": 5.0
     }
   ]
 }
